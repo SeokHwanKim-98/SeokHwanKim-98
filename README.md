@@ -1,16 +1,24 @@
-## Hi there 👋
+# 안녕하세요 👋
 
-<!--
-**SeokHwanKim-98/SeokHwanKim-98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+온디바이스 AI와 임베디드 소프트웨어 개발을 공부하고 있습니다. STM32 보드에서 센서 입력을 읽고 모터와 디스플레이를 제어하는 펌웨어를 만들었습니다.
 
-Here are some ideas to get you started:
+**교육 과정** · KDT AI캠퍼스 온디바이스AI SW개발 1기
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 관심 분야
+
+- STM32 기반 임베디드 펌웨어
+- 센서·액추에이터 연동과 주변장치 제어
+- 엣지 디바이스에서의 AI 추론
+
+## 기술 스택
+
+| 분야 | 기술 |
+| --- | --- |
+| 펌웨어 | C · STM32F411 · STM32 HAL |
+| 주변장치 제어 | GPIO · 타이머 PWM · ADC/DMA · I²C · UART |
+
+## 프로젝트
+
+| 프로젝트 | 주요 내용 | 기술 |
+| --- | --- | --- |
+| [STM32 스마트홈](https://github.com/SeokHwanKim-98/try) | STM32 보드 한 대에서 온습도·수위·불꽃 센서와 창문·팬·블라인드 등의 장치를 함께 제어하는 스마트홈 모형 | C · STM32 HAL · PWM · ADC/DMA |
