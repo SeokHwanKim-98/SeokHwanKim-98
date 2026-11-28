@@ -1,31 +1,32 @@
-# 안녕하세요 👋
+# 온디바이스 AI · 임베디드 SW
 
-온디바이스 AI와 임베디드 소프트웨어 개발을 공부하고 있습니다. STM32 보드에서 센서 입력을 읽고 모터와 디스플레이를 제어하는 펌웨어를 만들었습니다.
+안녕하세요. 카메라로 얻은 정보를 보드의 제어 동작으로 연결하는 온디바이스 AI와 임베디드 소프트웨어를 공부하고 있습니다.
 
-**교육 과정** · KDT AI캠퍼스 온디바이스AI SW개발 1기
+**교육 과정** · KDT AI캠퍼스 온디바이스AI SW개발 1기  
+**관심 분야** · 엣지 AI 추론, STM32 펌웨어, 센서·액추에이터 연동
 
-## 관심 분야
+## 주요 프로젝트
 
-- STM32 기반 임베디드 펌웨어
-- 센서·액추에이터 연동과 주변장치 제어
-- 엣지 디바이스에서의 AI 추론
+### 공공 CCTV 기반 도로 파손 분석
+
+YOLO로 영상 속 도로 파손을 탐지하고 파손 정도를 파악하는 프로젝트입니다. 개별 촬영 영상에서는 파손 부위를 비교적 잘 검출했지만, 공공 CCTV에서는 촬영 각도와 파손 부위까지의 거리가 달라 안정적으로 파악하기 어려웠습니다.
+
+### [STM32 스마트홈](https://github.com/Bushdoor/smarthome)
+
+STM32 보드 한 대에서 온습도·수위·불꽃 센서를 읽고 창문·팬·블라인드 등을 제어하는 스마트홈 모형입니다. [시스템 구성과 구현 정리](https://github.com/SeokHwanKim-98/try/blob/main/README.md)
+
+### [Smart Alarm](https://github.com/SeokHwanKim-98/Project-SmartAlarm) · 비공개
+
+Jetson Nano의 YOLO 탐지 결과에 맞춰 서보모터로 카메라를 움직이는 스마트 CCTV 팀 프로젝트입니다. STM32의 출입 이벤트를 영상과 함께 기록하고, Raspberry Pi 웹 화면에서 실시간 영상과 저장 기록을 확인할 수 있습니다.
 
 ## 기술 스택
 
-| 분야 | 기술 |
-| --- | --- |
-| 펌웨어 | C · STM32F411 · STM32 HAL |
-| 주변장치 제어 | GPIO · 타이머 PWM · ADC/DMA · I²C · UART |
-| 컴퓨터 비전 | YOLO |
+![C](https://img.shields.io/badge/C-24577C?style=flat&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24577C?style=flat&logo=python&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-24577C?style=flat)
+![YOLO](https://img.shields.io/badge/YOLO-24577C?style=flat)
+![OpenCV](https://img.shields.io/badge/OpenCV-24577C?style=flat&logo=opencv&logoColor=white)
 
-## 프로젝트
-
-| 프로젝트 | 주요 내용 | 기술 |
-| --- | --- | --- |
-| 공공 CCTV 기반 도로 파손 분석 | 공공 CCTV 영상에서 도로 파손 정도를 파악하는 프로젝트 | YOLO |
-| [STM32 스마트홈](https://github.com/Bushdoor/smarthome)<br>[구현 정리](https://github.com/SeokHwanKim-98/try/blob/main/README.md) | STM32 보드 한 대에서 온습도·수위·불꽃 센서와 창문·팬·블라인드 등의 장치를 함께 제어하는 스마트홈 모형 | C · STM32 HAL · PWM · ADC/DMA |
-| [Smart Alarm](https://github.com/SeokHwanKim-98/Project-SmartAlarm) (비공개) | YOLO로 객체를 탐지하고 서보모터로 카메라를 회전시켜 대상을 추적하는 스마트 CCTV 팀 프로젝트. 출입 센서 이벤트에 따라 영상을 기록하고 웹에서 조회·제어 | YOLO · Jetson Nano · STM32 · Raspberry Pi · 서보모터 |
-
-### 도로 파손 분석에서 확인한 한계
-
-개별 촬영 영상에서는 파손 부위를 비교적 잘 검출했습니다. 공공 CCTV 영상에 적용했을 때는 촬영 각도와 파손 부위까지의 거리 등 촬영 조건이 달라, 파손 정도를 안정적으로 파악하기 어려웠습니다.
+- **펌웨어** · STM32F411, STM32 HAL, GPIO, PWM, ADC/DMA, I²C, UART
+- **엣지 비전** · Jetson Nano, 객체 탐지와 추적, MJPEG 스트리밍
+- **웹·데이터** · Raspberry Pi, PHP, MariaDB
