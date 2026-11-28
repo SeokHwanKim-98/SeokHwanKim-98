@@ -23,7 +23,7 @@
 | 프로젝트 | 주요 내용 | 기술 |
 | --- | --- | --- |
 | 공공 CCTV 기반 도로 파손 분석 | 공공 CCTV 영상에서 도로 파손 정도를 파악하는 프로젝트 | YOLO |
-| [STM32 스마트홈](https://github.com/SeokHwanKim-98/try) | STM32 보드 한 대에서 온습도·수위·불꽃 센서와 창문·팬·블라인드 등의 장치를 함께 제어하는 스마트홈 모형 | C · STM32 HAL · PWM · ADC/DMA |
+| [STM32 스마트홈](https://github.com/Bushdoor/smarthome)<br>[구현 정리](https://github.com/SeokHwanKim-98/try/blob/main/README.md) | STM32 보드 한 대에서 온습도·수위·불꽃 센서와 창문·팬·블라인드 등의 장치를 함께 제어하는 스마트홈 모형 | C · STM32 HAL · PWM · ADC/DMA |
 
 ### 도로 파손 분석에서 확인한 한계
 
