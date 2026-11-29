@@ -18,15 +18,3 @@ STM32 보드 한 대에서 온습도·수위·불꽃 센서를 읽고 창문·�
 ### [Smart Alarm](https://github.com/SeokHwanKim-98/Project-SmartAlarm) · 비공개
 
 Jetson Nano의 YOLO 탐지 결과에 맞춰 서보모터로 카메라를 움직이는 스마트 CCTV 팀 프로젝트입니다. STM32의 출입 이벤트를 영상과 함께 기록하고, Raspberry Pi 웹 화면에서 실시간 영상과 저장 기록을 확인할 수 있습니다.
-
-## 기술 스택
-
-![C](https://img.shields.io/badge/C-24577C?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-24577C?style=flat&logo=python&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-24577C?style=flat)
-![YOLO](https://img.shields.io/badge/YOLO-24577C?style=flat)
-![OpenCV](https://img.shields.io/badge/OpenCV-24577C?style=flat&logo=opencv&logoColor=white)
-
-- **펌웨어** · STM32F411, STM32 HAL, GPIO, PWM, ADC/DMA, I²C, UART
-- **엣지 비전** · Jetson Nano, 객체 탐지와 추적, MJPEG 스트리밍
-- **웹·데이터** · Raspberry Pi, PHP, MariaDB
